@@ -138,7 +138,7 @@ function downloadResult() {
       <RouterLink to="/" class="back-link">← 返回看板</RouterLink>
       <div>
         <h1>本地视频去水印</h1>
-        <p class="subtitle">基于 OpenCV Telea 修复算法，输出格式与原视频一致，原音轨完整保留</p>
+        <p class="subtitle">基于 OpenCV Telea 修复算法，保留原视频格式和原音轨；画面经重新编码导出</p>
       </div>
     </header>
 
